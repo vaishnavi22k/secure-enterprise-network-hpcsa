@@ -25,13 +25,13 @@ The project demonstrates practical networking, security, troubleshooting, and te
 
 The topology includes:
 
-- 2 Cisco 2911 routers
-- 2 Cisco 2960 switches
-- 6 employee PCs
-- 1 internal server
-- 1 simulated public web server
-- 4 internal VLANs
-- 1 simulated WAN/ISP connection
+ 2 Cisco 2911 routers
+ 2 Cisco 2960 switches
+ 6 employee PCs
+ 1 internal server
+ 1 simulated public web server
+ 4 internal VLANs
+ 1 simulated WAN/ISP connection
 
 ---
 
@@ -39,16 +39,16 @@ The topology includes:
 
 The main objectives were to:
 
-- Segment departments using VLANs
-- Configure access and trunk ports
-- Implement router-on-a-stick
-- Provide automatic addressing through DHCP
-- Enable inter-VLAN communication
-- Restrict departmental traffic using extended ACLs
-- Simulate internet connectivity through an ISP router
-- Configure NAT/PAT for internal clients
-- Validate connectivity and security controls
-- Document the final configuration and test results
+1.Segment departments using VLANs
+2.Configure access and trunk ports
+3.Implement router-on-a-stick
+4.Provide automatic addressing through DHCP
+5.Enable inter-VLAN communication
+6.Restrict departmental traffic using extended ACLs
+7.Simulate internet connectivity through an ISP router
+8.Configure NAT/PAT for internal clients
+9.Validate connectivity and security controls
+10.Document the final configuration and test results
 
 ---
 
@@ -275,15 +275,15 @@ show running-config
 
 During the build, several issues were identified and resolved:
 
-- Corrected switch and router interface selection
-- Reconnected the R1-to-SW1 link using the intended GigabitEthernet ports
-- Verified VLAN assignments with `show vlan brief`
-- Verified trunk operation with `show interfaces trunk`
-- Confirmed router subinterfaces were in an `up/up` state
-- Validated DHCP address assignment on each department VLAN
-- Verified ACL behavior using ping tests and hit counters
-- Troubleshot NAT/PAT until internal clients could reach the public server
-- Confirmed successful translation with `show ip nat translations`
+1.Corrected switch and router interface selection
+2.Reconnected the R1-to-SW1 link using the intended GigabitEthernet ports
+3.Verified VLAN assignments with `show vlan brief`
+4.Verified trunk operation with `show interfaces trunk`
+5.Confirmed router subinterfaces were in an `up/up` state
+6.Validated DHCP address assignment on each department VLAN
+7.Verified ACL behavior using ping tests and hit counters
+8.Troubleshot NAT/PAT until internal clients could reach the public server
+9.Confirmed successful translation with `show ip nat translations`
 
 ---
 
@@ -291,21 +291,21 @@ During the build, several issues were identified and resolved:
 
 This project demonstrates practical experience with:
 
-- Cisco Packet Tracer
-- IPv4 addressing and subnetting
-- VLAN creation and port assignment
-- 802.1Q trunking
-- Router-on-a-stick
-- DHCP configuration
-- Static IP addressing
-- Inter-VLAN routing
-- Extended ACL design and implementation
-- Default routing
-- NAT/PAT
-- Connectivity validation
-- Cisco IOS verification commands
-- Network troubleshooting
-- Technical documentation
+   Cisco Packet Tracer
+   IPv4 addressing and subnetting
+   VLAN creation and port assignment
+   802.1Q trunking
+   Router-on-a-stick
+   DHCP configuration
+   Static IP addressing
+   Inter-VLAN routing
+   Extended ACL design and implementation
+   Default routing
+   NAT/PAT
+   Connectivity validation
+   Cisco IOS verification commands
+   Network troubleshooting
+   Technical documentation
 
 ---
 
@@ -356,17 +356,17 @@ packet-tracer/secure-small-enterprise-network.pkt
 
 Potential extensions include:
 
-- Separate management VLAN
-- Switch port security
-- DHCP snooping
-- Dynamic ARP Inspection
-- SSH-only device administration
-- Centralized DNS
-- Syslog and NTP services
-- Redundant switching and routing
-- EtherChannel
-- Wireless network segmentation
-- IPv6 addressing and routing
+ Separate management VLAN
+ Switch port security
+ DHCP snooping
+ Dynamic ARP Inspection
+ SSH-only device administration
+ Centralized DNS
+ Syslog and NTP services
+ Redundant switching and routing
+ EtherChannel
+ Wireless network segmentation
+ IPv6 addressing and routing
 
 ---
 
@@ -376,14 +376,14 @@ This project demonstrates the complete design and validation of a segmented smal
 
 The final environment successfully provides:
 
-- Department-based VLAN segmentation
-- Inter-VLAN routing
-- Automated IP assignment
-- Controlled access between departments
-- Internal server access
-- Simulated public network connectivity
-- NAT/PAT translation
-- Public web access
+ Department-based VLAN segmentation
+ Inter-VLAN routing
+ Automated IP assignment
+ Controlled access between departments
+ Internal server access
+ Simulated public network connectivity
+ NAT/PAT translation
+ Public web access
 
 The lab strengthened practical skills in Cisco IOS configuration, network security, connectivity testing, and troubleshooting.
 
